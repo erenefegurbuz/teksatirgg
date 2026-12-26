@@ -9,3 +9,7 @@ League of Legends maçlarını Riot API ve timeline verileri üzerinden analiz e
 - **Gemini AI + kural yedeği:** Gemini API anahtarı varsa 2 paragraflık özet üretir; erişim veya kota sorununda kural tabanlı motora düşer.
 - **Kuyruk filtresi ve geçmiş yönetimi:** `ALL`, `RANKED` ve `ARAM` filtreleri, boş kayıt temizliği ve `error.log` görüntüleme.
 - **Masaüstü pop-up:** Maç sonunda kısa özet ve "Neden bu yorum?" notu gösterir.
+
+## Kurulum ve Çalıştırma
+
+Zip Dosyası İçerisindeki Dosyayı Masaüstüne Çıkartın ve o Dosyanın İçerisindeki "build_exe.bat" Adlı Dosyası Çalıştırın. Yaklaşık 30 Saniye İçerisinde "dist" Klasörünün İçinde Uygulama Hazır Bir Şekilde Bekliyor Olacaktır.
